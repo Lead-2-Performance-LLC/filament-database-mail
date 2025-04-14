@@ -15,12 +15,6 @@
         "issues": "https://github.com/martinpetricko/filament-database-mail/issues",
         "source": "https://github.com/martinpetricko/filament-database-mail"
     },
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/Lead-2-Performance/laravel-database-mail"
-        }
-    ],
     "license": "proprietary",
     "authors": [
         {
@@ -32,7 +26,7 @@
     "require": {
         "php": "^8.2",
         "filament/filament": "^3.3",
-        "martinpetricko/laravel-database-mail": "dev-main",
+        "martinpetricko/laravel-database-mail": "^1.2",
         "spatie/laravel-package-tools": "^1.19"
     },
     "require-dev": {

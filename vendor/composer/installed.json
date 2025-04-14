@@ -4060,17 +4060,17 @@
         },
         {
             "name": "martinpetricko/laravel-database-mail",
-            "version": "dev-main",
-            "version_normalized": "dev-main",
+            "version": "1.2.2",
+            "version_normalized": "1.2.2.0",
             "source": {
                 "type": "git",
-                "url": "git@github.com:Lead-2-Performance/laravel-database-mail.git",
-                "reference": "d92ae34c6622f652ef77749ace115c8c67bf8f38"
+                "url": "https://github.com/MartinPetricko/laravel-database-mail.git",
+                "reference": "1926db741cc150f0ed22cad6a1d66b3031103c8b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Lead-2-Performance/laravel-database-mail/zipball/d92ae34c6622f652ef77749ace115c8c67bf8f38",
-                "reference": "d92ae34c6622f652ef77749ace115c8c67bf8f38",
+                "url": "https://api.github.com/repos/MartinPetricko/laravel-database-mail/zipball/1926db741cc150f0ed22cad6a1d66b3031103c8b",
+                "reference": "1926db741cc150f0ed22cad6a1d66b3031103c8b",
                 "shasum": ""
             },
             "require": {
@@ -4087,17 +4087,16 @@
                 "pestphp/pest-plugin-arch": "^3.0",
                 "pestphp/pest-plugin-laravel": "^3.1"
             },
-            "time": "2025-04-14T01:52:57+00:00",
-            "default-branch": true,
+            "time": "2025-04-12T08:44:03+00:00",
             "type": "library",
             "extra": {
                 "laravel": {
-                    "providers": [
-                        "MartinPetricko\\LaravelDatabaseMail\\LaravelDatabaseMailServiceProvider"
-                    ],
                     "aliases": {
                         "LaravelDatabaseMail": "MartinPetricko\\LaravelDatabaseMail\\Facades\\LaravelDatabaseMail"
-                    }
+                    },
+                    "providers": [
+                        "MartinPetricko\\LaravelDatabaseMail\\LaravelDatabaseMailServiceProvider"
+                    ]
                 }
             },
             "installation-source": "dist",
@@ -4107,32 +4106,7 @@
                     "MartinPetricko\\LaravelDatabaseMail\\Database\\Factories\\": "database/factories/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "MartinPetricko\\LaravelDatabaseMail\\Example\\": "example/",
-                    "MartinPetricko\\LaravelDatabaseMail\\Tests\\": "tests/"
-                }
-            },
-            "scripts": {
-                "post-autoload-dump": [
-                    "@composer run prepare"
-                ],
-                "prepare": [
-                    "@php vendor/bin/testbench package:discover --ansi"
-                ],
-                "analyse": [
-                    "vendor/bin/phpstan analyse"
-                ],
-                "test": [
-                    "vendor/bin/pest"
-                ],
-                "test-coverage": [
-                    "vendor/bin/pest --coverage"
-                ],
-                "format": [
-                    "vendor/bin/pint"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -4156,6 +4130,16 @@
                 "issues": "https://github.com/martinpetricko/laravel-database-mail/issues",
                 "source": "https://github.com/martinpetricko/laravel-database-mail"
             },
+            "funding": [
+                {
+                    "url": "https://filamentphp.com/plugins/martin-petricko-database-mail",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/MartinPetricko",
+                    "type": "github"
+                }
+            ],
             "install-path": "../martinpetricko/laravel-database-mail"
         },
         {
