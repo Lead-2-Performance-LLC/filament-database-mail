@@ -18,7 +18,7 @@
     "repositories": [
         {
             "type": "vcs",
-            "url": "https://github.com/Lead-2-Performance/filament-database-mail"
+            "url": "https://github.com/Lead-2-Performance/laravel-database-mail"
         }
     ],
     "license": "proprietary",
