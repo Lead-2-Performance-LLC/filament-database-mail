@@ -1,0 +1,84 @@
+{
+    "name": "martinpetricko/filament-database-mail",
+    "description": "FilamentPHP package that adds mail template management to filament panel.",
+    "keywords": [
+        "MartinPetricko",
+        "filament-database-mail",
+        "laravel-database-mail",
+        "laravel",
+        "filament",
+        "database",
+        "mail"
+    ],
+    "homepage": "https://github.com/martinpetricko/filament-database-mail",
+    "support": {
+        "issues": "https://github.com/martinpetricko/filament-database-mail/issues",
+        "source": "https://github.com/martinpetricko/filament-database-mail"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/Lead-2-Performance/filament-database-mail"
+        }
+    ],
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Martin Petricko",
+            "email": "matopetricko@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "filament/filament": "^3.3",
+        "martinpetricko/laravel-database-mail": "dev-main",
+        "spatie/laravel-package-tools": "^1.19"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.1",
+        "laravel/pint": "^1.21",
+        "nunomaduro/collision": "^8.6",
+        "orchestra/testbench": "^10.0",
+        "pestphp/pest": "^3.7",
+        "pestphp/pest-plugin-arch": "^3.0",
+        "pestphp/pest-plugin-laravel": "^3.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "MartinPetricko\\FilamentDatabaseMail\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MartinPetricko\\FilamentDatabaseMail\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": "@composer run prepare",
+        "prepare": "@php vendor/bin/testbench package:discover --ansi",
+        "analyse": "vendor/bin/phpstan analyse",
+        "test": "vendor/bin/pest",
+        "test-coverage": "vendor/bin/pest --coverage",
+        "format": "vendor/bin/pint"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "phpstan/extension-installer": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "MartinPetricko\\FilamentDatabaseMail\\FilamentDatabaseMailServiceProvider"
+            ],
+            "aliases": {
+                "FilamentDatabaseMail": "MartinPetricko\\FilamentDatabaseMail\\Facades\\FilamentDatabaseMail"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
